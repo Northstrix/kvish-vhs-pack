@@ -35,7 +35,7 @@ Available localizations:
 
 ✅ Finnish (Finland)
 
-### Modification & Redistribution
+# Modification & Redistribution
 
 You may incorporate the code of the Kvish VHS Pack into your project as long as you preserve the [project license](https://github.com/Northstrix/kvish-vhs-pack/blob/main/LICENSE), the content of the ``Attribution & Third-Party Licenses`` section, and the UI component collection license presented below:
 ```
