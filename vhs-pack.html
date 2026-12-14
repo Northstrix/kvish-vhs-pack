@@ -7085,6 +7085,7 @@ const VhsApp = () => {
     const [tab, setTab] = useState('effect');
     // The brand (logo, app name, plugin name) links to /: a click goes to the top of the first tab; dragging it drags the link.
     const kvBrandGoTop = (e) => { e.preventDefault(); setTab('effect'); window.scrollTo({ top: 0, left: 0 }); document.querySelectorAll('.kv-side-panel, .kv-side-panel *').forEach(el => { if (el.scrollTop) el.scrollTop = 0; }); };
+    const kvSelfHref = window.location.href.split('#')[0];
     const [vals, setVals] = useState(makeDefaultVals);
     const [enabled, setEnabled] = useState(makeDefaultEnabled);
     const [frozen, setFrozen] = useState(false);
@@ -7137,7 +7138,7 @@ const VhsApp = () => {
 
             <aside className="kv-side-panel md:w-[var(--kv-panel-w,520px)] md:max-w-[46vw] w-full flex flex-col min-h-0 md:h-full max-h-[62vh] md:max-h-none">
                 <div className="flex items-center justify-between px-4 py-3 shrink-0 gap-2">
-                    <a href="/" onClick={kvBrandGoTop} className="kv-brand flex items-center group min-w-0" title={t('appName') || 'Kvish'}
+                    <a href={kvSelfHref} onClick={kvBrandGoTop} className="kv-brand flex items-center group min-w-0" title={t('appName') || 'Kvish'}
                         onMouseEnter={brandOn} onMouseLeave={brandOff} onFocus={brandOn} onBlur={brandOff}>
                         <img src={window.KV_LOGO_SRC} alt={t('logo') || 'Logo'} className="w-[34px] h-[34px] shrink-0" draggable={false} />
                         <span className="flex flex-col leading-none mx-3 min-w-0">
