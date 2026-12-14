@@ -1,9 +1,11 @@
 # Kvish VHS Pack
 A collection of VHS-inspired visual effects usable both as a Kvish plugin and a standalone web app.
 
+SourceForge page: https://sourceforge.net/projects/kvish-vhs-pack/
+
 Check it out at: https://northstrix.github.io/kvish-vhs-pack/vhs-pack.html
 
-<br/>
+![Alt Kvish VHS Pack Preview](https://raw.githubusercontent.com/Northstrix/kvish-vhs-pack/refs/heads/main/kvish-vhs-pack-preview.webp)
 
 Available localizations:
 
